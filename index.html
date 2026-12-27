@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+  <title>Upgrade Simulator</title><link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div><div class="tiny">TELEGRAM MINI GAME</div><h1>⚡ Upgrade Simulator</h1></div>
+      <div class="balance">🪙 <b id="coins">—</b></div>
+    </header>
+    <section class="profile card">
+      <div><div class="muted">Игрок</div><h2 id="player">Фермер</h2><span class="pill">Уровень <b id="level">1</b></span></div>
+      <div class="avatar">👾</div>
+    </section>
+    <nav class="tabs">
+      <button class="tab active" data-tab="upgrade">⚡ Апгрейд</button>
+      <button class="tab" data-tab="cases">🎁 Кейсы</button>
+      <button class="tab" data-tab="mines">💣 Мины</button>
+      <button class="tab" data-tab="collection">🧠 Коллекция</button>
+    </nav>
+    <section id="upgrade" class="view card">
+      <h2>⚡ Улучшение монеты</h2><div class="big-icon">🪙</div>
+      <p class="muted">Сила клика: <b id="power">1</b></p>
+      <button id="earn" class="secondary">Нажать и заработать</button>
+      <button id="upgrade-btn">Улучшить · <span id="upgrade-cost">25</span> 🪙</button>
+    </section>
+    <section id="cases" class="view card hidden">
+      <h2>🎁 Кейсы</h2><div class="case-art">🎁</div>
+      <p>Один кейс стоит 40 монет. Награды идут по фиксированному порядку — содержимое прозрачно.</p>
+      <div class="loot-list">Noobini → Cappuccino → Pixel Shark → Tiny Dragon</div>
+      <button id="open-case">Открыть кейс · 40 🪙</button><p id="case-result" class="result"></p>
+    </section>
+    <section id="mines" class="view card hidden">
+      <h2>💣 Поле испытаний</h2>
+      <p class="muted">Открой 3 безопасные клетки. Это головоломка без ставок и потери монет.</p>
+      <div class="mine-grid" id="mine-grid"></div><p id="mine-status" class="result">Выбери клетку.</p>
+    </section>
+    <section id="collection" class="view card hidden">
+      <h2>🧠 Твоя коллекция</h2><div id="inventory" class="inventory">Пока пусто — открой первый кейс!</div>
+    </section>
+    <div id="notice" role="status" class="notice"></div>
+    <footer>Прототип 0.1 · Игровые монеты не имеют денежной стоимости</footer>
+  </main>
+  <script src="app.js"></script>
+</body></html>
